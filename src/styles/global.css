@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+header {
+  @apply bg-olive-400 text-white p-4 shadow-2xl rounded-b-lg;
+}
+
+footer {
+  @apply flex justify-end gap-4 mt-8 bg-olive-400 p-4 rounded-t-lg ;
+}
+
+
+.dark{
+    header {
+        @apply bg-slate-700 text-mist-300 p-4 shadow-2xl rounded-b-lg;
+    }
+    footer {
+        @apply flex justify-end gap-4 mt-8 bg-slate-700 p-4 rounded-t-lg ;
+    }
+    body{
+        @apply bg-gray-900 text-mist-300;  
+    }
+
+}

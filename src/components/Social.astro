@@ -1,0 +1,10 @@
+---
+
+const { platform, username } = Astro.props;
+
+---
+
+<div class="bg-mist-400/90 border border-mist-500 hover:bg-mist-400/70 hover:shadow-md text-white p-3 rounded-md ">
+  <a href={`https://www.${platform}.com/${username}`}>{platform}</a>
+
+</div>
